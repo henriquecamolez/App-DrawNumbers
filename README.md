@@ -16,7 +16,7 @@ SDK Android configurado
 
 JDK 17+
 
-📈 Roadmap
+ Roadmap
 
  Melhorar UI/UX
 
@@ -26,12 +26,12 @@ JDK 17+
 
  Publicar versão na Play Store
 
-👨‍💻 Autor
+ Autor
 
 Desenvolvido por Wagner Henrique Camolez
 
 Se você curte projetos Android, dá uma estrela ⭐ no repositório!
 
-📜 Licença
+ Licença
 
 Este projeto é aberto para estudos e melhorias.
